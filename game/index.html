@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Bingo Dawn — Kalahari Serum Run</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main id="game-shell" aria-label="Bingo Dawn flight game">
+    <canvas id="flight-canvas" width="1280" height="720"></canvas>
+    <div id="tip">ARROWS / WASD fly · SPACE divert at storm wall · P pause · R restart</div>
+  </main>
+  <!-- Classic scripts load in dependency order, including when opened via file://. -->
+  <script src="./js/missions.js"></script>
+  <script src="./js/landing-grader.js"></script>
+  <script src="./js/flight-model.js"></script>
+  <script src="./js/terrain.js"></script>
+  <script src="./js/career.js"></script>
+  <script src="./js/renderer.js"></script>
+  <script src="./js/hud.js"></script>
+  <script src="./js/main.js"></script>
+</body>
+</html>
